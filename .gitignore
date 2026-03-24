@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Except these files
+!.gitignore
+!README.md
+!main.py
+!input_path.json
+!requirements.txt
+
