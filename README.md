@@ -1,6 +1,6 @@
 # ConvertLabelling_mat2mia
 
-This script reads `elec2atlas.mat` files from subject folders and creates a single TSV file with AAL localization results.
+This script reads `elec2atlas.mat` files from subject folders and creates a single TSV file with electrode coordinates and AAL localization results.
 
 ## What you need
 
@@ -50,6 +50,16 @@ The script creates this file in the dataset root:
 ```text
 All_Subjects_AAL_localization.tsv
 ```
+
+The output contains these columns:
+
+- `Patient`
+- `Electrode`
+- `X`
+- `Y`
+- `Z`
+- `Lateralization`
+- `Region`
 
 ## Notes
 
